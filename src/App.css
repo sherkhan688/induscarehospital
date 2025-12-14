@@ -1,0 +1,384 @@
+#root {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 2rem;
+    text-align: center;
+}
+
+.logo {
+    height: 6em;
+    padding: 1.5em;
+    will-change: filter;
+    transition: filter 300ms;
+}
+
+.logo:hover {
+    filter: drop-shadow(0 0 2em #646cffaa);
+}
+
+.logo.react:hover {
+    filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    a:nth-of-type(2) .logo {
+        animation: logo-spin infinite 20s linear;
+    }
+}
+
+.card {
+    padding: 2em;
+}
+
+.read-the-docs {
+    color: #888;
+}
+
+
+/* HERO VIDEO */
+
+.video-hero {
+    position: relative;
+    height: 90vh;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 0 0 30px 30px;
+}
+
+.hero-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(60%);
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.7));
+}
+
+.hero-text {
+    position: absolute;
+    bottom: 10%;
+    left: 5%;
+    color: #fff;
+}
+
+.title {
+    font-size: 3.5rem;
+    font-weight: 800;
+}
+
+.subtitle {
+    font-size: 1.4rem;
+    margin: 10px 0 20px;
+}
+
+.btn-primary {
+    display: inline-block;
+    padding: 14px 26px;
+    background: #0077ff;
+    color: #fff;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background: #0059d1;
+}
+
+
+/* ABOUT SECTION */
+
+.about-grid {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    margin: 70px 0;
+}
+
+.about-text ul li {
+    margin: 10px 0;
+}
+
+.about-images {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.img-large {
+    width: 350px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.img-small {
+    width: 250px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+
+/* SERVICES */
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2.4rem;
+    font-weight: 700;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+}
+
+.service-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+.service-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.service-info {
+    padding: 15px;
+    text-align: center;
+}
+
+
+/* APPOINTMENT */
+
+.appointment-form {
+    max-width: 600px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-row {
+    display: flex;
+    gap: 15px;
+}
+
+
+/* GALLERY */
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+.gallery-img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+
+/* FULL PAGE SLIDER */
+
+.slider-section {
+    width: 100%;
+    height: 90vh;
+    position: relative;
+    overflow: hidden;
+}
+
+.slide {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    transform: scale(1.1);
+    transition: opacity 1.5s ease, transform 2s ease;
+}
+
+.slide.active {
+    opacity: 1;
+    transform: scale(1);
+}
+
+
+/* DARK OVERLAY */
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    backdrop-filter: blur(2px);
+}
+
+
+/* HERO TEXT */
+
+.hero-content {
+    position: absolute;
+    top: 52%;
+    left: 5%;
+    transform: translateY(-50%);
+    color: white;
+    text-shadow: 0 4px 8px rgba(0, 0, 0, 0.6);
+}
+
+.hero-content h1 {
+    font-size: 4rem;
+    font-weight: 800;
+}
+
+.hero-content p {
+    font-size: 1.4rem;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+
+/* PREMIUM BUTTON */
+
+.primary-btn {
+    display: inline-block;
+    padding: 14px 30px;
+    background: linear-gradient(135deg, #007bff, #0056d6);
+    border-radius: 50px;
+    color: #fff;
+    font-size: 1.2rem;
+    text-decoration: none;
+    box-shadow: 0 6px 20px rgba(0, 123, 255, 0.4);
+    transition: 0.3s;
+}
+
+.primary-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0, 123, 255, 0.6);
+}
+
+
+/* ABOUT SECTION */
+
+.about {
+    display: flex;
+    justify-content: space-between;
+    margin: 80px 0;
+    gap: 40px;
+}
+
+.about-box {
+    width: 50%;
+}
+
+.about-box h2 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.about-gallery {
+    width: 50%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.about-gallery img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+
+/* SERVICES GRID */
+
+.services {
+    margin: 80px 0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.6rem;
+    margin-bottom: 40px;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.service-card {
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+}
+
+.service-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.service-card p {
+    padding: 12px;
+    text-align: center;
+    font-weight: 600;
+}
+
+
+/* APPOINTMENT FORM */
+
+.appointment form {
+    max-width: 600px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.row {
+    display: flex;
+    gap: 15px;
+}
+
+input {
+    padding: 14px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
